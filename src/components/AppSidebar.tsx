@@ -35,7 +35,7 @@ export function AppSidebar() {
             <Map className="h-4 w-4 text-primary-foreground" />
           </div>
           {!collapsed && (
-            <span className="font-bold text-lg tracking-tight">LifeLink</span>
+            <span className="font-bold text-lg tracking-tight">RescueNet</span>
           )}
         </div>
       </SidebarHeader>

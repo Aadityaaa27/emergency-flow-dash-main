@@ -22,7 +22,7 @@ export default function Landing() {
             <div className="h-9 w-9 rounded-lg bg-primary flex items-center justify-center">
               <Map className="h-5 w-5 text-primary-foreground" />
             </div>
-            <span className="font-bold text-xl tracking-tight">LifeLink</span>
+            <span className="font-bold text-xl tracking-tight">RescueNet</span>
           </div>
           <div className="flex items-center gap-3">
             <Button variant="ghost" size="sm" onClick={() => navigate("/dashboard")}>Dashboard</Button>
